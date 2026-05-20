@@ -1,0 +1,8 @@
+manifest_version: 1
+name: custom-user-agent
+version: 1.0.0
+description: Inject configurable User-Agent and extra headers for Hermes OpenAI-compatible clients
+author: custom-user-agent contributors
+kind: standalone
+provides_hooks: []
+provides_tools: []
